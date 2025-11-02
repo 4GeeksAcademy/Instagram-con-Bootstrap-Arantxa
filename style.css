@@ -1,0 +1,35 @@
+.logOut{
+
+    color:rgb(202, 32, 32);
+}
+.container-fluid  {
+    padding: 5px 60px ;
+
+}
+.fa-instagram{
+    padding-right:6px ;
+}
+.buttonSetting{
+    margin-left: 35px;
+}
+.buttonLocation, .buttonCamera{
+    margin-top: 10px;
+    border: 1px solid rgb(209, 205, 205);
+    border-radius: 8%;
+
+}
+.buttonClose,.buttonPublish{
+        border-radius: 8%;
+
+}
+
+.containerPost{
+    background-color: rgb(162, 208, 209);
+    max-width: 720px;
+    padding: 0;
+}
+img{
+   width: 100%;
+    height: auto;
+    object-fit: cover;
+}
