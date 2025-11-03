@@ -6,8 +6,9 @@
     padding: 5px 60px ;
 
 }
+/*
 .fa-instagram{
-    padding-right:6px ;
+  padding-right:6px ;
 }
 .buttonSetting{
     margin-left: 35px;
@@ -21,15 +22,11 @@
 .buttonClose,.buttonPublish{
         border-radius: 8%;
 
-}
+}*/
 
 .containerPost{
     background-color: rgb(162, 208, 209);
-    max-width: 720px;
-    padding: 0;
+   
 }
-img{
-   width: 100%;
-    height: auto;
-    object-fit: cover;
-}
+/* max-width: 720px;
+    padding: 0;*/
