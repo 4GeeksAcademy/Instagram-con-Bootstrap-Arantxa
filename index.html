@@ -15,94 +15,101 @@
 </head>
 
 <body>
-<!--bg-body-tertiary es un fondo neutro -->
-<!--navbar-expand-lg es para el tema del icono de la hamburguesa que no se vea a nose que sean pantallas mas pequeñas que lg-->
-  <nav class="navbar navbar-expand-lg bg-body-tertiary ">
-    <div class="container-fluid ">
-      <!--me-auto mb-2 mb-lg-0-->
-      <!--El align te alinea los iconos verticalmente-->
-      <!--navbar-nav es para enlaces de navegacion como un ul o .nav-link si es para la marca mejor navbar-brand-->
-      <!--me es margind right-->
-      <a class="navbar-brand  align-items-center me-2 ">
-        <!--el fa puede ser con numero 5x o tallas xs,lg,xl-->
-        <!--pe-1 es padding-right -->
-        <i class="fa-brands fa-instagram  fa-xl pe-1 "></i>
-        <!--el h2 le da el mismo tamaño y peso que un <h1>-->
-        <span class="navbar-brand mb-0 h1">Instagram</span>
-      </a>
-  
-          <!--Es el boton de la hamburguesa para hacer responsive y data-bs-target le damos el nombre 
+  <header>
+    <!--bg-body-tertiary es un fondo neutro -->
+    <!--navbar-expand-lg es para el tema del icono de la hamburguesa que no se vea a nose que sean pantallas mas pequeñas que lg-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+      <div class="container-fluid ">
+        <!--me-auto mb-2 mb-lg-0-->
+        <!--El align te alinea los iconos verticalmente-->
+        <!--navbar-nav es para enlaces de navegacion como un ul o .nav-link si es para la marca mejor navbar-brand-->
+        <!--me es margind right-->
+        <a class="navbar-brand  align-items-center me-2 ">
+          <!--el fa puede ser con numero 5x o tallas xs,lg,xl-->
+          <!--pe-1 es padding-right -->
+          <i class="fa-brands fa-instagram  fa-xl pe-1 "></i>
+          <!--el h2 le da el mismo tamaño y peso que un <h1>-->
+          <span class="navbar-brand mb-0 h1">Instagram</span>
+        </a>
+
+        <!--Es el boton de la hamburguesa para hacer responsive y data-bs-target le damos el nombre 
           y con el id de despues le indicamos lo que va dentro.-->
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navActions"
-        aria-controls="navActions" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navActions"
+          aria-controls="navActions" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
 
 
-      <div class="collapse navbar-collapse" id="navActions">
-        <div class="ms-auto d-flex align-items-center flex-column flex-sm-row  gap-2 mt-2 mt-md-0">
+        <div class="collapse navbar-collapse" id="navActions">
+          <div class="ms-auto d-flex align-items-center flex-column flex-sm-row  gap-2  mt-md-0 mb-2">
 
             <!--px es lesft y right y py top y bottom -->
             <!--w-100 te dice que coja el tamaño entero EN EL MOVIL-->
             <!--w-md-auto te dice que coja el ancho que ocupa el texto en el tamaño del escritorio-->
-          <button type="button" class="btn btn-success w-100 w-md-auto flex-md-grow-1   text-nowrap  mt-3 btn-sm px-3 py-2 " data-bs-toggle="modal"
-            data-bs-target="#exampleModal">
-            Create a new post</button>
-          <!--Aqui empieza el modal-->
+            <!--flex-md-row cambia la direccion de los elementos segun el tamaño de pantalla y el 1 se aplica al HIJO -->
+            <!--text-nowrap hace que el texto no se parta si el tamaño es pequeño-->
+            <button type="button"
+              class="btn btn-success w-100 w-md-auto flex-md-grow-1   text-nowrap  mt-2 btn-sm px-3 py-2 "
+              data-bs-toggle="modal" data-bs-target="#exampleModal">
+              Create a new post</button>
+            <!--Aqui empieza el modal-->
 
-          <div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
-            <div class="modal-dialog">
-              <div class="modal-content">
-                <div class="modal-header">
-                  <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
-                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <!--Cuerpo modal e iconos -->
-                <div class="modal-body">
-                  <h1 for="message-text" class="col-form-label">Caption: </h1>
-                  <!--<label for="message-text" class="col-form-label" ></label>-->
-                  <textarea class="form-control" id="message-text"></textarea>
-                  <!-- el border te pone un pequeño borde y rounded te redondea las puntas y mt-2 te pone margin top-->
-                  <!--CADA NUMERO de margin o padding son como 8px-->
-                  <button class="btn btn-light buttonCamera border rounded mt-2" title="camera"><i class=" fa-solid
+            <div class="modal fade" id="exampleModal" tabindex="-1">
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <!--fs-5  es el tamaño del texto -->
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <!--Cuerpo modal e iconos -->
+                  <div class="modal-body">
+                    <h1 for="message-text" class="col-form-label">Caption: </h1>
+                    <textarea class="form-control" id="message-text"></textarea>
+                    <!-- el border te pone un pequeño borde y rounded te redondea las puntas y mt-2 te pone margin top-->
+                    <!--CADA NUMERO de margin o padding son como 8px-->
+                    <button class="btn btn-light buttonCamera border rounded mt-2" title="camera"><i class=" fa-solid
                   fa-camera"></i></button>
-                  <button class="btn btn-light buttonLocation border rounded mt-2" title="location "><i class="
+                    <button class="btn btn-light buttonLocation border rounded mt-2" title="location "><i class="
                   fa-solid fa-location-dot"></i></button>
-                </div>
-                <div class="modal-footer">
-                  <button type="button" class="btn btn-secondary buttonClose rounded"
-                    data-bs-dismiss="modal">Close</button>
-                  <button type="button" class="btn btn-success buttonPublish rounded">Publish</button>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary buttonClose rounded"
+                      data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-success buttonPublish rounded">Publish</button>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="dropdown    w-100 w-md-auto">
-            <!--Cambiar data-toggle por data-bs-toggle-->
-            <!--ms-5 es margin left-->
-            <button class="btn btn-secondary btn-sm dropdown-toggle  w-100 w-md-auto mt-3 px-3 py-2" type="button" id="dropdownMenuButton1"
-              data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-gear"></i> </button>
+            <!--tambien tenemos que poner  w-100 w-md-auto aqui porque el div por defecto tiene inline-block -->
+            <div class="dropdown w-100 w-md-auto">
+              <!--Cambiar data-toggle por data-bs-toggle-->
+              <!--mt3- es margin top-->
+              <!--px-3 es relleno horizontal-->
+              <!--py-2 es relleno vertical-->
 
-            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg-end" aria-labelledby="dropdownMenuButton1">
-              <li><a class="dropdown-item" href="#">Profile</a></li>
-              <li><a class="dropdown-item" href="#">Accessibility</a></li>
-              <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item logOut" href="#">Log out</a></li>
-            </ul>
+              <button class="btn btn-secondary btn-sm dropdown-toggle  w-100 w-md-auto mt-2 px-3 py-2" type="button"
+                id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-gear"></i> </button>
+
+              <ul class="dropdown-menu dropdown-menu-end dropdown-menu-lg-end" aria-labelledby="dropdownMenuButton1">
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><a class="dropdown-item" href="#">Accessibility</a></li>
+                <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item logOut" href="#">Log out</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </nav>
+    </nav>
 
-
-
+  </header>
 
 
   <!--TABS sirven para poner botones en la misma pagina y poder ir cambiando de paginas -->
@@ -122,10 +129,12 @@
 
   </ul>
 
+
   <!--AQUI EMPIEZA EL CONTINER GRID DE FOTOS-->
+
   <!--dentro del tab-content van la informacion que quieres mostrar en las pestañas de los nav-tabs-->
   <!-- en el nav-tabs ponemos un href y en tab-content el id SE TIENEN QUE LLAMAR igual y asi se comunican-->
-   <!--el tab-pane indica que es un bloque de pestañas el fade es una animacion de apareces y desaparecery el show active es lo que se muestra primero -->
+  <!--el tab-pane indica que es un bloque de pestañas el fade es una animacion de apareces y desaparecery el show active es lo que se muestra primero -->
 
   <div class="tab-content">
     <div class=" tab-pane fade show active container-fluid " id="seccion1">
@@ -133,13 +142,60 @@
       <!--Aqui empieza el cuerpo de la imagen-->
       <div class="row mt-3">
         <div class="col-12  col-md-6 col-lg-4 mb-3  ">
-          <img src="https://c.files.bbci.co.uk/48DD/production/_107435681_perro1.jpg" class="img-fluid">
+          <img src="https://c.files.bbci.co.uk/48DD/production/_107435681_perro1.jpg" class="img-fluid w-100 h-100">
         </div>
         <div class="col-12  col-md-6  col-lg-4 mb-3">
-          <img src="https://c.files.bbci.co.uk/48DD/production/_107435681_perro1.jpg" class="img-fluid">
+          <img src="https://www.americanbible.org/wp-content/uploads/2024/08/animals_herocore-1200x600-c-default.jpg"
+            class="img-fluid w-100 h-100">
         </div>
         <div class="col-12 col-md-6  col-lg-4 mb-3 ">
-          <img src="https://c.files.bbci.co.uk/48DD/production/_107435681_perro1.jpg" class="img-fluid">
+          <img
+            src="https://www.telemundo.com/sites/nbcutelemundo/files/styles/fit-560w/public/images/article/cover/2018/04/19/tigre-caminando.jpg?ramen_itok=iqwQftIcTf"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12  col-md-6  col-lg-4 mb-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9cY8TpGWhzpOPEtts-iS1jOyVzJ2g_YCWZg&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12 col-md-6  col-lg-4 mb-3 ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrFAtn0I2NNkpHJghPH5090sM_CuHBFIOx8Q&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12  col-md-6  col-lg-4 mb-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1udQCl1pDX11KOJqCdqG8_mN6_al2xgtyFw&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12 col-md-6  col-lg-4 mb-3 ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWDhV1mLAxG-Moms_00vbwMvWZX-9q8Ojk0A&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12  col-md-6  col-lg-4 mb-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS21e2XulZH48YTXcE8DYLy_rE2SOIuAnbLqg&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12 col-md-6  col-lg-4 mb-3 ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTpvqJ4SBYx9d_qdW2-AAt6TtC7yL4s3NSsA&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12  col-md-6  col-lg-4 mb-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcocjk4dlLpa9loNzm9kNlPenUAa86SFB10A&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12 col-md-6  col-lg-4 mb-3 ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbhScDHqp-Cve2zFYTGhodpGng_X-0Gfmfg&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12 col-md-6  col-lg-4 mb-3 ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqWF4tOY6QZjGgqw2kBNSWXrRxwzQi4EnAxw&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12  col-md-6  col-lg-4 mb-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUDR3dwAkdxP8HebETlYVuuuYjWZ3we-__-A&s"
+            class="img-fluid w-100 h-100">
+        </div>
+        <div class="col-12 col-md-6  col-lg-4 mb-3 ">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1PVRZofDEUzvQThCix07Xz2kI-eHX8nE3_g&s"
+            class="img-fluid w-100 h-100">
         </div>
       </div>
 
@@ -148,42 +204,100 @@
 
 
     <!--AQUI EMPIEZA EL CONTINER DE POST INSTAGRAM-->
-    <div class="tab-pane fade container-fluid" id="seccion2">
+
+    <div class="tab-pane fade container-fluid my-3" id="seccion2">
       <!--Te centra todo el contenido -->
-      <div class="row justify-content-center">
+      <div class="row justify-content-center  my-3  ">
         <!--Si se hace asi queda mas responsive -->
-        <div class="col-12 col-sm-10 col-md-8 col-lg-6">
+        <div class="col-12 col-sm-10 col-md-8 col-lg-6 border rounded p-0 ">
           <!-- hace que sus hijos se alinee en la misma linea 
         justify-content-between los distribuye de izquierda a derecha 
          align-items-start los alinea en el top, center seria en medio y end abajo
           mb-3 magin bottom -->
-
-          <!--TITULO INSTAGRAM-->
-          <div class="d-flex justify-content-between align-items-start mb-3">
+          <!-- EN ESTE DIV PONEMOS EL TITULO DE INSTAGRAM-->
+          <div class="d-flex justify-content-between align-items-start py-3 w-100 ">
             <!-- el fs controla el tamaño de la fuente depende del tamaño de la pantalla fs-2 tamaño grande por defecto
          y fs-md-1 si la pantalla tiene el tamaño de md lo hace mas pequeño.-->
 
-            <h1 class="fs-2 fs-md-1 m-0">My Crazy dog Spark!</h1>
-
-            <span class="ps-3">08/26</span>
+            <h1 class="fs-2 fs-md-1 ms-2">My Crazy dog Spark!</h1>
+            <!-- tambien puede ser ps o pe quiere decir start o end como left o right -->
+            <span class="m-0 pe-1 me-2">08/26</span>
           </div>
-           <!--IMAGEN INSTAGRAM-->
+          <!--AQUI PONEMOS LA IMAGEN -->
           <!--img-fluid es ajusta la imagen al ancho disponible-->
-          <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi0PDfyyodLAdbPjWwlzDCl2cVsAJdXsOUZu_z1K6uVBYyJsXP0AdiIWAxnQGqzYM9eTDcc-JOlxILrdfj4GqfHEkwFwaO_m0bER0TRQ&s=10"
-            class="img-fluid d-block mx-auto mb-3" alt="post">
 
-             <!--TEXTO INSTAGRAM-->
-          <h2 class="fs-4 mb-1">204 Likes</h2>
-          <p class="mb-4">This is an example of a very good photo that you can post on instagram</p>
+
+          <img src="https://www.americanbible.org/wp-content/uploads/2024/08/animals_herocore-1200x600-c-default.jpg"
+            class="img-fluid m-0 p-0 d-block w-100 " alt="post">
+
+          <!--AQUI ORGANIZAMOS EL TEXTO DE INSTAGRAM-->
+          <div class="m-0 p-1 px-2">
+            <span class=" .fs-6 my-3 "> <strong>204 Likes </strong></span>
+            <p class="mb-4">This is an example of a very sm photo that you can post on instagra This is an example of a
+              very good photo that you can post on instagramm</p>
+          </div>
         </div>
       </div>
+
+
+
+      <!--SEGUNDO POST-->
+
+      <div class="row justify-content-center  my-3  ">
+        <div class="col-12 col-sm-10 col-md-8 col-lg-6 border rounded p-0 ">
+          <div class="d-flex justify-content-between align-items-start py-3 w-100 ">
+            <h1 class="fs-2 fs-md-1 ms-2">My Crazy dog Spark!</h1>
+            <span class="m-0 pe-1 me-2">08/26</span>
+          </div>
+          <img
+            src="https://s2.elespanol.com/2021/08/05/curiosidades/naturaleza-planeta-tierra/601957550_199460115_1024x576.jpg"
+            class="img-fluid m-0 p-0 d-block w-100 " alt="post">
+          <div class="m-0 p-1 px-2">
+            <span class=" .fs-6 my-3 "> <strong>204 Likes </strong></span>
+            <p class="mb-4">This is an example of a very sm photo that you can post on instagra This is an example of a
+              very good photo that you can post on instagramm</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="row justify-content-center  my-3  ">
+        <div class="col-12 col-sm-10 col-md-8 col-lg-6 border rounded p-0 ">
+          <div class="d-flex justify-content-between align-items-start py-3 w-100 ">
+            <h1 class="fs-2 fs-md-1 ms-2">My Crazy dog Spark!</h1>
+            <span class="m-0 pe-1 me-2">08/26</span>
+          </div>
+          <img
+            src="https://static.nationalgeographicla.com/files/styles/image_3200/public/nationalgeographic1514800.webp?w=1600&h=1065"
+            class="img-fluid m-0 p-0 d-block w-100 " alt="post">
+          <div class="m-0 p-1 px-2">
+            <span class=" .fs-6 my-3 "> <strong>204 Likes </strong></span>
+            <p class="mb-4">This is an example of a very sm photo that you can post on instagra This is an example of a
+              very good photo that you can post on instagramm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center  my-3  ">
+        <div class="col-12 col-sm-10 col-md-8 col-lg-6 border rounded p-0 ">
+          <div class="d-flex justify-content-between align-items-start py-3 w-100 ">
+            <h1 class="fs-2 fs-md-1 ms-2">My Crazy dog Spark!</h1>
+            <span class="m-0 pe-1 me-2">08/26</span>
+          </div>
+          <img
+            src="https://www.telemundo.com/sites/nbcutelemundo/files/styles/fit-560w/public/images/article/cover/2018/04/19/tigre-caminando.jpg?ramen_itok=iqwQftIcTf"
+            class="img-fluid m-0 p-0 d-block w-100 " alt="post">
+          <div class="m-0 p-1 px-2">
+            <span class=" .fs-6 my-3 "> <strong>204 Likes </strong></span>
+            <p class="mb-4">This is an example of a very sm photo that you can post on instagra This is an example of a
+              very good photo that you can post on instagramm</p>
+          </div>
+        </div>
+      </div>
+
     </div>
-
-
   </div>
 
-  <script src="script.js"></script>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
@@ -191,53 +305,3 @@
 </body>
 
 </html>
-
-
-<!--document.querySelectorAll('.nav-link').forEach(link => {
-  link.addEventListener('click', function (e) {
-    e.preventDefault();
-
-    // Desactivar tabs y paneles
-    document.querySelectorAll('.nav-link').forEach(a => a.classList.remove('active'));
-    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-
-    // Destino desde data-target o href
-    const targetId = this.getAttribute('data-target') || this.getAttribute('href');
-    if (targetId && targetId.startsWith('#')) {
-      const panel = document.querySelector(targetId);
-      if (panel) {
-        this.classList.add('active');
-        panel.classList.add('active');
-      }
-    }
-  });
-});-->
-
-<!--   <div class=" tab-pane fade container-fluid containerPost  " id="seccion2">
-      <div class="row justify-content-center">
-        <div class="col-12 col-sm-10 col-md-8 col-lg-6"">
-       
-          <div class="row">
-            <div class="col-11">
-              <h1>My Crazy dog Spark!</h1>
-            </div>
-            <div class="col-1  d-flex align-items-center justify-content-end">
-              <p>08/26</p>
-            </div>
-          </div>
-          <div class="row">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi0PDfyyodLAdbPjWwlzDCl2cVsAJdXsOUZu_z1K6uVBYyJsXP0AdiIWAxnQGqzYM9eTDcc-JOlxILrdfj4GqfHEkwFwaO_m0bER0TRQ&s=10"
-             class="img-fluid"
-              >
-
-          </div>
-          <div class="row">
-            <div class="col-12">
-              <h1>204 Likes</h1>
-              <p>This is an example of a very good photo that you can post on instagram</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>-->
